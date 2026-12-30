@@ -1,0 +1,14 @@
+{
+  "name": "husalf",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "dev:worker": "wrangler dev --config worker/wrangler.jsonc --port 8787 --test-scheduled",
+    "dev:app": "node scripts/serve.mjs",
+    "deploy:worker": "wrangler deploy --config worker/wrangler.jsonc"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}

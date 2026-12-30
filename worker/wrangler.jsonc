@@ -1,0 +1,12 @@
+{
+  "name": "husalf",
+  "main": "src/index.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true,
+  // Every hour. The worker itself works out what time it is in Denmark.
+  "triggers": { "crons": ["0 * * * *"] },
+  "durable_objects": { "bindings": [{ "name": "STORE", "class_name": "Store" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Store"] }],
+  "vars": { "APP_URL": "https://bjarkelund.github.io/Husalf/" },
+  "observability": { "enabled": true }
+}
